@@ -9,7 +9,7 @@
 
 ## Purpose
 
-Package the supplied service with a multi-stage Docker build. Keep compilers, caches, credentials, and source history out of the runtime image, then run the service as a non-root user.
+Package the included service with a multi-stage Docker build. Keep compilers, caches, credentials, and source history out of the runtime image, then run the service as a non-root user.
 
 ## Learning objectives
 

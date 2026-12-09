@@ -1,4 +1,4 @@
-"""Public static checks; runtime evidence still requires Docker."""
+# Public static checks; runtime evidence still requires Docker.
 from pathlib import Path
 
 dockerfile = [line.strip().lower() for line in Path("Dockerfile").read_text(encoding="utf-8").splitlines() if line.strip() and not line.lstrip().startswith("#")]
